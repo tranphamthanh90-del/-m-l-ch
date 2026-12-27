@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">Giờ Âm Lịch</string>
+    <string name="app_author">Tác giả: Trần Phạm Thành</string>
+    <string name="app_subtitle">Hoạt động ngoại tuyến • Thuật toán Hồ Ngọc Đức (UTC+7)</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_clock">Đồng Hồ</string>
+    <string name="nav_calendar">Lịch Âm</string>
+    <string name="nav_settings">Cài Đặt</string>
+
+    <!-- Clock Screen -->
+    <string name="clock_timezone_badge">Việt Nam • UTC+7</string>
+    <string name="clock_format_24h">24 giờ</string>
+    <string name="clock_format_12h">12 giờ</string>
+    <string name="clock_lunar_hour_title">Giờ Âm Lịch hiện tại</string>
+    <string name="clock_hoang_dao">Giờ Hoàng Đạo</string>
+    <string name="clock_hac_dao">Giờ Hắc Đạo</string>
+    <string name="clock_khac_format">Khắc %1$d/8</string>
+    <string name="clock_lunar_date_label">Âm lịch</string>
+    <string name="clock_leap_month_suffix">(nhuận)</string>
+    <string name="clock_can_chi_year">Năm</string>
+    <string name="clock_can_chi_month">Tháng</string>
+    <string name="clock_can_chi_day">Ngày</string>
+    <string name="clock_six_auspicious_hours">6 Giờ Hoàng Đạo trong ngày</string>
+    <string name="clock_countdown_title">Mốc báo giờ tiếp theo</string>
+    <string name="clock_countdown_paused">Báo giờ tự động đang tắt</string>
+    <string name="clock_countdown_quiet">Đang trong giờ yên lặng ban đêm</string>
+    <string name="clock_auto_announce_on">Báo giờ tự động: BẬT</string>
+    <string name="clock_auto_announce_off">Báo giờ tự động: TẮT</string>
+    <string name="clock_speak_now">Đọc ngay</string>
+    <string name="clock_speaking">Đang đọc…</string>
+    <string name="clock_desk_mode">Để bàn</string>
+    <string name="clock_keep_screen_on">Giữ sáng</string>
+    <string name="clock_exit_desk_mode">Thoát chế độ để bàn</string>
+    <string name="clock_desk_hint">Chạm màn hình để hiện nút điều khiển</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_title">Lịch Vạn Niên</string>
+    <string name="calendar_today">Hôm nay</string>
+    <string name="calendar_prev_month">Tháng trước</string>
+    <string name="calendar_next_month">Tháng sau</string>
+    <string name="calendar_mung_1">Mùng 1</string>
+    <string name="calendar_ram_15">Rằm 15</string>
+    <string name="calendar_selected_day_detail">Chi tiết ngày chọn</string>
+    <string name="calendar_legend_mung1">Mùng 1 Âm</string>
+    <string name="calendar_legend_ram">Rằm (15 Âm)</string>
+    <string name="calendar_legend_today">Hôm nay</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Cài Đặt &amp; Chạy Ngầm</string>
+    <string name="settings_section_schedule">Lịch báo giờ tự động</string>
+    <string name="settings_section_voice">Giọng đọc &amp; Âm thanh</string>
+    <string name="settings_section_quiet">Giờ yên lặng ban đêm</string>
+    <string name="settings_section_appearance">Giao diện hiển thị</string>
+    <string name="settings_section_permissions">Quyền hệ thống &amp; Chạy ngầm bền bỉ</string>
+    <string name="settings_section_logs">Nhật ký 8 lượt đọc gần nhất</string>
+
+    <string name="settings_auto_enable">Bật báo giờ tự động</string>
+    <string name="settings_auto_enable_desc">Dùng AlarmManager chính xác kết hợp dịch vụ nền để tự đọc giờ cả khi tắt màn hình hoặc vuốt đóng ứng dụng</string>
+    <string name="settings_interval">Chu kỳ đọc</string>
+    <string name="settings_interval_15">15 phút</string>
+    <string name="settings_interval_30">30 phút</string>
+    <string name="settings_interval_60">60 phút</string>
+    <string name="settings_interval_1">Thử 1 phút</string>
+
+    <string name="settings_speech_style">Kiểu đọc giờ</string>
+    <string name="settings_speech_12h">Tự nhiên 12 giờ</string>
+    <string name="settings_speech_24h">Chuẩn 24 giờ</string>
+    <string name="settings_include_lunar_hour">Đọc kèm Giờ Âm Lịch</string>
+    <string name="settings_include_lunar_hour_desc">Đọc Can Chi giờ, Khắc hiện tại và Hoàng Đạo / Hắc Đạo</string>
+    <string name="settings_include_lunar_date_top_hour">Đọc Ngày Âm vào giờ chẵn (:00)</string>
+    <string name="settings_include_lunar_date_top_hour_desc">Tự động đọc ngày tháng năm Âm lịch khi đúng giờ chẵn</string>
+    <string name="settings_chime_style">Kiểu chuông báo</string>
+    <string name="settings_preview_chime">Nghe thử</string>
+    <string name="settings_speech_rate">Tốc độ đọc</string>
+    <string name="settings_use_alarm_stream">Dùng âm lượng Báo thức</string>
+    <string name="settings_use_alarm_stream_desc">Phát chuông và đọc giờ kể cả khi điện thoại đang ở chế độ im lặng hoặc rung</string>
+
+    <string name="settings_quiet_enable">Bật giờ yên lặng ban đêm</string>
+    <string name="settings_quiet_desc">Tạm ngưng phát chuông và đọc giờ trong khung giờ nghỉ ngơi</string>
+    <string name="settings_quiet_start">Bắt đầu</string>
+    <string name="settings_quiet_end">Kết thúc</string>
+
+    <string name="settings_theme_system">Theo hệ thống</string>
+    <string name="settings_theme_light">Sáng</string>
+    <string name="settings_theme_dark">Tối</string>
+
+    <string name="perm_exact_alarm_title">Báo thức chính xác</string>
+    <string name="perm_exact_alarm_desc">Cho phép đánh thức thiết bị đúng mốc :00, :15, :30, :45</string>
+    <string name="perm_battery_title">Không hạn chế pin nền</string>
+    <string name="perm_battery_desc">Tránh hệ thống chặn báo giờ khi đã vuốt đóng ứng dụng</string>
+    <string name="perm_notification_title">Quyền thông báo</string>
+    <string name="perm_notification_desc">Hiển thị thông báo ngắn khi dịch vụ nền đang đọc giờ</string>
+    <string name="perm_tts_title">Cài đặt giọng đọc TTS</string>
+    <string name="perm_tts_desc">Chọn công cụ Google TTS và tải giọng tiếng Việt ngoại tuyến</string>
+    <string name="perm_status_granted">Đã cấp</string>
+    <string name="perm_status_needed">Cần bật</string>
+    <string name="perm_status_open">Mở cài đặt</string>
+
+    <string name="logs_empty">Chưa có lượt đọc nào. Nhấn \"Đọc ngay\" hoặc bật báo giờ tự động để bắt đầu.</string>
+    <string name="logs_clear">Xóa nhật ký</string>
+
+    <!-- Notification Channel & Foreground Service -->
+    <string name="notif_channel_name">Báo giờ âm lịch tự động</string>
+    <string name="notif_channel_desc">Thông báo ngắn khi ứng dụng phát chuông và đọc giờ tiếng Việt trong nền</string>
+    <string name="notif_service_title">Giờ Âm Lịch đang báo giờ</string>
+    <string name="notif_service_text">Đang phát chuông và đọc giờ tiếng Việt…</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_banner_art">Minh họa trăng vàng và núi non truyền thống</string>
+    <string name="cd_toggle_theme">Đổi giao diện Sáng Tối</string>
+    <string name="cd_moon_phase">Pha trăng theo ngày Âm lịch</string>
+</resources>

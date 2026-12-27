@@ -1,0 +1,6 @@
+{
+  "name": "Giờ Âm Lịch",
+  "description": "Ứng dụng đồng hồ số, Lịch Âm Việt Nam (thuật toán Hồ Ngọc Đức UTC+7) và báo giờ tự động bằng giọng đọc tiếng Việt hoạt động hoàn toàn ngoại tuyến — Tác giả: Trần Phạm Thành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
