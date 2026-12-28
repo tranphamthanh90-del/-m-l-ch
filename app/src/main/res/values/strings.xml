@@ -106,6 +106,16 @@
     <string name="notif_service_title">Giờ Âm Lịch đang báo giờ</string>
     <string name="notif_service_text">Đang phát chuông và đọc giờ tiếng Việt…</string>
 
+    <!-- Home Screen Widget -->
+    <string name="widget_name">Giờ &amp; Âm Lịch</string>
+    <string name="widget_description">Đồng hồ giờ Việt Nam (UTC+7), ngày Âm lịch, Giờ Can Chi, Khắc 1/8 và Hoàng Đạo</string>
+    <string name="widget_cd_speak_now">Đọc giờ ngay từ widget</string>
+    <string name="widget_cd_refresh">Làm mới Giờ Âm Lịch</string>
+    <string name="widget_add_title">Thêm Widget ra màn hình chính</string>
+    <string name="widget_add_desc">Hiển thị trực tiếp đồng hồ, ngày Âm lịch, Giờ Can Chi và Khắc ngay trên màn hình chính</string>
+    <string name="widget_add_action">Thêm ngay</string>
+    <string name="widget_pin_fallback">Nhấn giữ màn hình chính → chọn Widget → kéo \"Giờ &amp; Âm Lịch\" ra ngoài</string>
+
     <!-- Content Descriptions -->
     <string name="cd_banner_art">Minh họa trăng vàng và núi non truyền thống</string>
     <string name="cd_toggle_theme">Đổi giao diện Sáng Tối</string>

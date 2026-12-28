@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import android.widget.Toast
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.AutoAwesome
@@ -32,6 +33,7 @@ import androidx.compose.material.icons.filled.NotificationsActive
 import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material.icons.filled.Schedule
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material.icons.outlined.LightMode
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -53,6 +55,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -70,6 +73,7 @@ import com.example.ui.CountdownState
 import com.example.ui.components.LunarPhaseVisual
 import com.example.ui.theme.JetBrainsMonoFamily
 import com.example.ui.theme.LocalLunarColors
+import com.example.widget.LunarClockWidgetProvider
 
 @Composable
 fun ClockScreen(
@@ -115,15 +119,37 @@ fun ClockScreen(
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
-                    IconButton(
-                        onClick = onCycleTheme,
-                        modifier = Modifier.testTag("btn_cycle_theme")
-                    ) {
-                        Icon(
-                            imageVector = Icons.Filled.Brightness6,
-                            contentDescription = stringResource(R.string.cd_toggle_theme),
-                            tint = MaterialTheme.colorScheme.primary
-                        )
+                    val context = LocalContext.current
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(
+                            onClick = {
+                                val pinned = LunarClockWidgetProvider.requestPinWidget(context)
+                                if (!pinned) {
+                                    Toast.makeText(
+                                        context,
+                                        context.getString(R.string.widget_pin_fallback),
+                                        Toast.LENGTH_LONG
+                                    ).show()
+                                }
+                            },
+                            modifier = Modifier.testTag("btn_pin_widget_clock")
+                        ) {
+                            Icon(
+                                imageVector = Icons.Filled.Widgets,
+                                contentDescription = stringResource(R.string.widget_add_title),
+                                tint = MaterialTheme.colorScheme.secondary
+                            )
+                        }
+                        IconButton(
+                            onClick = onCycleTheme,
+                            modifier = Modifier.testTag("btn_cycle_theme")
+                        ) {
+                            Icon(
+                                imageVector = Icons.Filled.Brightness6,
+                                contentDescription = stringResource(R.string.cd_toggle_theme),
+                                tint = MaterialTheme.colorScheme.primary
+                            )
+                        }
                     }
                 }
             }

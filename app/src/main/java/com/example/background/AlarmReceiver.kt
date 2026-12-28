@@ -7,6 +7,7 @@ import android.os.PowerManager
 import com.example.data.AnnouncementLogEntry
 import com.example.data.SettingsRepository
 import com.example.lunar.HoNgocDucLunarEngine
+import com.example.widget.LunarClockWidgetProvider
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -41,6 +42,7 @@ class AlarmReceiver : BroadcastReceiver() {
 
                 // Always chain the next exact alarm first so background schedule never stops
                 AlarmScheduler.scheduleNext(appContext, settings)
+                LunarClockWidgetProvider.updateAllWidgetsNow(appContext)
 
                 val nowMillis = System.currentTimeMillis()
                 val snapshot = HoNgocDucLunarEngine.getSnapshot(nowMillis)

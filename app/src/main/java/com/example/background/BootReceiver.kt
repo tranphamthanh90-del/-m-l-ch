@@ -5,6 +5,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import com.example.data.SettingsRepository
+import com.example.widget.LunarClockWidgetProvider
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -34,6 +35,10 @@ class BootReceiver : BroadcastReceiver() {
                 val settings = SettingsRepository(appContext).getCurrentSettings()
                 if (settings.autoAnnounceEnabled) {
                     AlarmScheduler.scheduleNext(appContext, settings)
+                }
+                if (LunarClockWidgetProvider.hasActiveWidgets(appContext)) {
+                    LunarClockWidgetProvider.updateAllWidgetsNow(appContext)
+                    LunarClockWidgetProvider.scheduleNextQuarterHourRefresh(appContext)
                 }
             } finally {
                 pendingResult.finish()

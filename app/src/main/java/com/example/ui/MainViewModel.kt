@@ -20,6 +20,7 @@ import com.example.lunar.DayDetailInfo
 import com.example.lunar.HoNgocDucLunarEngine
 import com.example.lunar.SolarDate
 import com.example.lunar.VietnamClockSnapshot
+import com.example.widget.LunarClockWidgetProvider
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -140,6 +141,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     fun refreshPermissionStatus() {
         _permissionStatus.value = SystemPermissionsHelper.checkStatus(getApplication())
+        LunarClockWidgetProvider.updateAllWidgetsAsync(getApplication())
     }
 
     fun setDeskMode(enabled: Boolean) {
@@ -149,6 +151,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     fun toggle24HourDisplay() {
         viewModelScope.launch {
             repository.updateSettings { it.copy(is24HourDisplay = !it.is24HourDisplay) }
+            LunarClockWidgetProvider.updateAllWidgetsNow(getApplication())
         }
     }
 

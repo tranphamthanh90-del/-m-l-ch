@@ -2,6 +2,7 @@ package com.example.ui.screens
 
 import android.Manifest
 import android.os.Build
+import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
@@ -42,6 +43,7 @@ import androidx.compose.material.icons.filled.RecordVoiceOver
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material.icons.filled.Warning
+import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -85,6 +87,7 @@ import com.example.data.IntervalOption
 import com.example.data.SpeechStyle
 import com.example.ui.theme.JetBrainsMonoFamily
 import com.example.ui.theme.LocalLunarColors
+import com.example.widget.LunarClockWidgetProvider
 import kotlin.math.roundToInt
 
 private enum class QuietPickerTarget { START, END }
@@ -388,7 +391,7 @@ fun SettingsScreen(
             }
         }
 
-        // 4. Appearance section
+        // 4. Appearance & Home Screen Widget section
         item(key = "sec_appearance") {
             SettingsSectionCard(
                 title = stringResource(R.string.settings_section_appearance),
@@ -409,6 +412,26 @@ fun SettingsScreen(
                         )
                     }
                 }
+
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+
+                PermissionActionRow(
+                    icon = Icons.Filled.Widgets,
+                    title = stringResource(R.string.widget_add_title),
+                    subtitle = stringResource(R.string.widget_add_desc),
+                    isGranted = null,
+                    onClick = {
+                        val pinned = LunarClockWidgetProvider.requestPinWidget(context)
+                        if (!pinned) {
+                            Toast.makeText(
+                                context,
+                                context.getString(R.string.widget_pin_fallback),
+                                Toast.LENGTH_LONG
+                            ).show()
+                        }
+                    },
+                    testTag = "btn_add_home_widget"
+                )
             }
         }
 

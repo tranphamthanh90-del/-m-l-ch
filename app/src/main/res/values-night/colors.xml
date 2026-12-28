@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg">#1B1714</color>
+    <color name="widget_stroke">#42372E</color>
+    <color name="widget_divider">#332A23</color>
+    <color name="widget_text_primary">#FFF6E5</color>
+    <color name="widget_text_secondary">#C4B7A8</color>
+    <color name="widget_accent_red">#EF7464</color>
+    <color name="widget_accent_gold">#F2C96B</color>
+    <color name="widget_hoang_dao_bg">#3D2E0C</color>
+    <color name="widget_hoang_dao_text">#FFDF8E</color>
+    <color name="widget_hac_dao_bg">#292736</color>
+    <color name="widget_hac_dao_text">#C9C4DE</color>
+    <color name="widget_btn_bg">#2B241E</color>
+    <color name="widget_btn_tint">#F2C96B</color>
+</resources>
